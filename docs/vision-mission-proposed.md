@@ -1,9 +1,13 @@
 # Vision & Mission — proposed rewrites (pending board approval)
 
-**Status:** Draft for board review. The website currently shows the **existing**
-(current) wording below. When the board approves a rewrite, it's a one-line swap
-in `src/pages/about.astro` (the `.vm-quote` paragraphs) — and anywhere else the
-statements appear.
+**Status:** Superseded. The site now shows the adopted Vision ("By 2036…") and
+Mission in `src/pages/about.astro` (the `.vm-quote` paragraphs) — that file is the
+source of truth. This note is kept for history only.
+
+> **Note:** The foundation does not run a diagnostics facility (lab work is "lab
+> coordination" with partner laboratories). The original statements below used
+> "diagnostic facility" / "diagnostics"; that wording is retired and must not be
+> reused on the site. The proposed rewrites have been corrected to match.
 
 ## Why revise
 
@@ -18,12 +22,12 @@ Standard guidance for writing these two statements:
 Issues with the current statements:
 - The **vision** ("to become the leading… center and diagnostic facility") is
   inward-facing (being #1) and carries operational detail ("free-standing…
-  diagnostic facility") that belongs in the mission.
+  diagnostic facility") — and the foundation does not run a diagnostics facility.
 - The **mission** is a single long run-on and uses dated wording ("manned by").
 
 ---
 
-## Current (live on the site)
+## Original (retired — no longer on the site)
 
 **Vision**
 > "To become the leading free-standing dialysis center and diagnostic facility in
@@ -49,13 +53,13 @@ Issues with the current statements:
 ## Proposed — Mission
 
 **Recommended (what / who / how, active, one clean sentence):**
-> "We provide the highest-quality hemodialysis and diagnostic care — expert, safe
+> "We provide the highest-quality hemodialysis care — expert, safe
 > and genuinely affordable — delivered by outstanding, compassionate people who put
 > the needs of every patient and family first."
 
 **Alternative (closest to the original wording):**
 > "To deliver best-quality, expert clinical care through modern, innovative and
-> affordable hemodialysis and diagnostics — provided by outstanding and
+> affordable hemodialysis — provided by outstanding and
 > compassionate people, and always responsive to the needs of our patients."
 
 ---

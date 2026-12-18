@@ -2,7 +2,8 @@
 
 The official website for St. John Biocare, built with [Astro](https://astro.build)
 and published free on **GitHub Pages**. Warm, human, hopeful — a foundation-run
-network of hemodialysis and diagnostic centers across Metro Manila.
+network of hemodialysis centers across Metro Manila, with lab work coordinated
+through trusted partner laboratories.
 
 ## How publishing works
 
